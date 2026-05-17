@@ -1,8 +1,8 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders Hematrik brand', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  // Karena brand sekarang berupa image alt, kita gunakan getByAltText atau getByRole
+  expect(screen.getByAltText(/Hematrik/i)).toBeInTheDocument();
 });

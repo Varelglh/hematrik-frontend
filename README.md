@@ -6,6 +6,19 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 In the project directory, you can run:
 
+## Hematrik dev setup
+
+- Frontend membaca base URL API dari env `REACT_APP_API_BASE_URL`.
+- Defaultnya mengarah ke backend Node: `http://127.0.0.1:3000`.
+- Karena Create React App default port-nya `3000`, disarankan jalankan frontend di `3001`.
+
+Contoh:
+
+```powershell
+Copy-Item .env.example .env
+npm start
+```
+
 ### `npm start`
 
 Runs the app in the development mode.\
